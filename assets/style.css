@@ -513,3 +513,9 @@ img.brand-mark{border-radius:11px}
  .wa-fab{bottom:84px;right:16px;width:54px;height:54px}footer{padding-bottom:72px}
 }
 @media(prefers-reduced-motion:reduce){.marq{overflow-x:auto}.marq ul[aria-hidden]{display:none}.c3b{transform:rotateX(-17deg) rotateY(-30deg)}.hl .flame{opacity:1;transform:none}}
+.nav-links a,.nav-cta,.brand-name small{white-space:nowrap}
+@media(max-width:1180px){.nav-in{gap:16px}.nav-links{gap:0}.nav-links a{letter-spacing:.05em;padding:10px 11px}.nav-cta{letter-spacing:.05em;padding:13px 18px}}
+@media(max-width:980px){
+ .nav-links,.nav-cta{display:none}.nav-burger{display:grid;place-items:center}
+ .nav-open .nav-links{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:16px 22px 24px}
+}
