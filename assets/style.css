@@ -390,3 +390,40 @@ footer{background:#0F1A28;color:#AEBBCB;padding:70px 0 0}
 .cc-picker b{font-family:var(--font-utility);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);display:block}
 .cc-picker span{font-size:.84rem;color:var(--muted)}
 .cc-hex{font-family:var(--font-utility);font-weight:700;color:var(--flame);text-transform:uppercase}
+
+
+/* ============================================================
+   v5 — real product photos and Agni Peak pack branding
+   ============================================================ */
+img.brand-mark{border-radius:11px}
+.hstat b span{font:inherit;letter-spacing:inherit;color:inherit}
+.section-head .accent{display:inline-block}
+.hero-photo{flex-direction:column;align-items:center}
+.hero-photo img{width:100%;height:auto;filter:drop-shadow(0 34px 34px rgba(15,26,40,.28))}
+.lineup-photo{width:min(620px,100%);height:auto;margin:0 auto;filter:drop-shadow(0 20px 18px rgba(15,26,40,.22))}
+.prod-art .ph{width:auto;height:78%;position:relative;z-index:1;filter:drop-shadow(0 14px 14px rgba(15,26,40,.24));transition:transform .5s cubic-bezier(.3,1.3,.4,1)}
+.prod-card:hover .prod-art .ph{transform:translateY(-7px) scale(1.045)}
+.prod-art:has(.ph){grid-template-rows:100%}
+.prod-cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.prod-cover::after{display:none}
+.prod-cover .prod-tag{background:#fff;border-color:#fff}
+.feat-3{grid-template-columns:repeat(3,1fr)}
+.pack-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:26px}
+.pack-shot{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+.pack-shot>img{width:100%;height:420px;object-fit:cover;object-position:50% 100%}
+.pack-carton>img{object-fit:contain;padding:28px 28px 14px}
+.pack-shot figcaption{margin-top:auto;padding:18px 24px 22px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.pack-shot figcaption b{display:block;color:var(--ink);font-size:1.1rem}
+.pack-nums{display:flex;align-items:center;gap:22px 56px;flex-wrap:wrap;margin-top:34px}
+.pack-nums b{display:block;font-family:var(--font-display);font-size:clamp(2rem,4vw,3rem);line-height:1;color:var(--flame-deep)}
+.pack-nums span{color:var(--muted);font-size:.95rem}
+.pack-nums .btn{margin-left:auto}
+@media(max-width:1020px){.hero-photo{max-width:620px;margin:34px auto 0}}
+@media(max-width:720px){
+ .pack-grid{grid-template-columns:1fr}
+ .pack-shot>img{height:300px}
+ .pack-nums{gap:20px 34px}
+ .pack-nums .btn{margin-left:0;width:100%;justify-content:center}
+}
+@media(max-width:1020px){.cc-grid{grid-template-columns:1fr;gap:36px}.feat-3{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.feat-3{grid-template-columns:1fr}}
